@@ -1,0 +1,4 @@
+seen.json
+new/
+__pycache__/
+.pytest_cache/
